@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lembar Jawaban LKPD - SMART VOUCHER (TeFa TKJ)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">TeFa <span>TKJ</span></div>
+            <ul class="nav-links">
+                <li><a href="#pengujian">Hasil Uji (A–D)</a></li>
+                <li><a href="#refleksi">10 Jawaban Refleksi</a></li>
+                <li><a href="#penjelasan">Penjelasan Kode</a></li>
+                <li><a href="#checklist">Checklist</a></li>
+            </ul>
+            <!-- HYPERLINK KE APLIKASI SMART VOUCHER -->
+            <a href="https://arrifa31.github.io/smartvoucherarrifa/" target="_blank" class="btn-nav-app">Buka Aplikasi ↗</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <span class="badge-pill">LEMBAR JAWABAN LKPD • PROYEK JAVASCRIPT</span>
+            <h1>SMART VOUCHER</h1>
+            <p class="hero-subtitle">Laporan Hasil Pengujian Skenario, Jawaban Pertanyaan Refleksi, dan Dokumentasi Kode Aplikasi Kasir Mini ISP Sekolah</p>
+            
+            <div class="hero-actions">
+                <!-- TOMBOL HYPERLINK UTAMA KE APK SMART VOUCHER -->
+                <a href="https://arrifa31.github.io/smartvoucherarrifa/" target="_blank" class="btn-hero-primary">
+                    🚀 Buka Aplikasi SMART VOUCHER
+                </a>
+                <a href="#pengujian" class="btn-hero-secondary">
+                    Lihat Hasil Pengujian
+                </a>
+            </div>
+            <p class="link-hint">KLIK YA!!</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Identitas Siswa -->
+        <section class="card identity-card">
+            <h2>Identitas Pengerjaan LKPD</h2>
+            <div class="identity-grid">
+                <div class="input-box">
+                    <label>Nama Siswa</label>
+                    <p class="section-desc"> Arrifa Uswatun Hasanah</p>
+                </div>
+                <div class="input-box">
+                    <label>Kelas</label>
+                    <p class="section-desc"> X PPLG 1</p>
+                </div>
+                <div class="input-box">
+                    <label>Tanggal Pengerjaan</label>
+                    <P class="section-desc"> 20 NOVEMBER 2026</P>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ringkasan Proyek & Rumus -->
+        <section class="grid-2">
+            <div class="card">
+                <div class="card-tag">Ringkasan Proyek</div>
+                <h2>Spesifikasi & Rumus Sistem</h2>
+                <p>Aplikasi <strong>SMART VOUCHER</strong> memproses transaksi penjualan voucher internet Mini ISP sekolah secara otomatis menggunakan JavaScript dengan ketentuan:</p>
+                <ul class="styled-list">
+                    <li><strong>Subtotal:</strong> <code>hargaVoucher * jumlahVoucher</code></li>
+                    <li><strong>Diskon (5%):</strong> <code>subtotal * (5 / 100)</code></li>
+                    <li><strong>Biaya Administrasi:</strong> <code>Rp1.000</code> (tetap per transaksi)</li>
+                    <li><strong>Total Pembayaran:</strong> <code>subtotal - diskon + 1000</code></li>
+                    <li><strong>Uang Kembalian:</strong> <code>uangPembayaran - totalPembayaran</code></li>
+                </ul>
+            </div>
+
+            <div class="card mission-card">
+                <div class="card-tag tag-butter">Akses Aplikasi</div>
+                <h2>Tautan Proyek Kasir</h2>
+                <p>Seluruh perhitungan di bawah ini telah diuji langsung pada aplikasi kasir <strong>SMART VOUCHER</strong> bertema <em>Butter Yellow & Sage Green</em>.</p>
+                <div class="folder-tree">
+                    <pre>📁 smart-voucher/
+ ├── 📄 index.html  (Struktur Form & Struk)
+ ├── 🎨 style.css   (Tema Butter Yellow & Sage Green)
+ └── ⚡ script.js   (Logika String & Aritmatika)</pre>
+                </div>
+                <div class="cta-inline">
+                    <p>Uji coba langsung di browser:</p>
+                    <a href="smart-voucher/index.html" target="_blank" class="btn-small">Buka smart-voucher/index.html →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN 8: JAWABAN SKENARIO PENGUJIAN (KASUS A - D) -->
+        <section id="pengujian" class="card">
+            <div class="card-tag">Bagian 8 • Hasil Pengujian</div>
+            <h2>Hasil Pengujian 4 Skenario (Diskon 5% & Admin Rp1.000)</h2>
+            <p class="section-desc">Berikut adalah hasil perhitungan otomatis dari aplikasi <strong>SMART VOUCHER</strong> untuk seluruh kasus uji yang diminta:</p>
+            
+            <div class="table-responsive">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Kasus</th>
+                            <th>Harga Voucher</th>
+                            <th>Jumlah</th>
+                            <th>Pembayaran</th>
+                            <th>Subtotal</th>
+                            <th>Diskon (5%)</th>
+                            <th>Total (+Admin Rp1.000)</th>
+                            <th>Kembalian</th>
+                            <th>Lulus?</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>A</strong></td>
+                            <td>Rp2.000</td>
+                            <td>5</td>
+                            <td>Rp20.000</td>
+                            <td><strong>Rp10.000</strong></td>
+                            <td>Rp500</td>
+                            <td><strong>Rp10.500</strong></td>
+                            <td><strong>Rp9.500</strong></td>
+                            <td><span class="status-pass">Lulus ✅</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>B</strong></td>
+                            <td>Rp10.000</td>
+                            <td>3</td>
+                            <td>Rp50.000</td>
+                            <td><strong>Rp30.000</strong></td>
+                            <td>Rp1.500</td>
+                            <td><strong>Rp29.500</strong></td>
+                            <td><strong>Rp20.500</strong></td>
+                            <td><span class="status-pass">Lulus ✅</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>C</strong></td>
+                            <td>Rp25.000</td>
+                            <td>2</td>
+                            <td>Rp60.000</td>
+                            <td><strong>Rp50.000</strong></td>
+                            <td>Rp2.500</td>
+                            <td><strong>Rp48.500</strong></td>
+                            <td><strong>Rp11.500</strong></td>
+                            <td><span class="status-pass">Lulus ✅</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>D</strong></td>
+                            <td>Rp75.000</td>
+                            <td>1</td>
+                            <td>Rp100.000</td>
+                            <td><strong>Rp75.000</strong></td>
+                            <td>Rp3.750</td>
+                            <td><strong>Rp72.250</strong></td>
+                            <td><strong>Rp27.750</strong></td>
+                            <td><span class="status-pass">Lulus ✅</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+</div>
+<div class="card-tag"> BUKTI PENGUJIAN</div>
+                <p class="input-box">BUKTI HASIL KASUS A</p>
+                <img src="struka.png" alt="struk a">
+                <img src="cnsla.png" alt="console a">
+                <p class="input-box"> BUKTI KASUS B</p>
+                <img src="strukb.png" alt="struk b"> 
+                <img src="cnslb.png" alt="consol b">
+                <p class="input-box"> BUKTI KASUS C</p>
+                <img src="strukc.png" alt="struk c">
+                <img src="cnslc.png" alt="console c">
+                <p class="input-box">BUKTI KASUS D</p>
+                <img src="strukd.png" alt="struk b">
+                <img src="cnsld.png" alt="console d">
+            
+        
+        </section>
+
+        <!-- BAGIAN 10: JAWABAN PERTANYAAN REFLEKSI & WAWANCARA -->
+        <section id="refleksi" class="card">
+            <div class="card-tag">Bagian 10 • Lembar Jawaban Refleksi</div>
+            <h2>Jawaban Pertanyaan Refleksi dan Wawancara</h2>
+            <p class="section-desc">Jawaban lengkap beserta referensi baris kode pada file <code>script.js</code> sebagai bahan presentasi dan wawancara dengan guru:</p>
+            
+            <div class="reflection-list">
+                <div class="answer-card">
+                    <div class="q-title">1. Mengapa harga voucher sebaiknya menggunakan tipe data <code>number</code>, bukan <code>string</code>?</div>
+                    <div class="a-body">
+                        <p class="section-desc"> agar harga voucher bisa dihitung. jika harga menggunakan tipe data string maka harga tidak akan bisa di hitung otomatis.</p>
+                    </div>
+                </div>
+
+                <div class="answer-card">
+                    <div class="q-title">2. Apa perbedaan <code>let</code>, <code>const</code>, dan <code>var</code>?</div>
+                    <div class="a-body">
+                        <ul>
+                            <li><strong><code>let</code>:</strong> Digunakan untuk variabel yang nilainya dapat berubah/diperbarui (contoh: <code>subtotal</code>, <code>diskon</code>) dan memiliki cakupan blok (<em>block-scoped</em>).</li>
+                            <li><strong><code>const</code>:</strong> Digunakan untuk nilai tetap (konstanta) yang tidak boleh diubah ulang setelah dideklarasikan (contoh: <code>const BIAYA_ADMIN = 1000</code>).</li>
+                            <li><strong><code>var</code>:</strong> Cara deklarasi lama di JavaScript yang bersifat <em>function-scoped</em> dan dapat dideklarasikan ulang, sehingga rentan menimbulkan bug pada program modern.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="answer-card">
+                    <div class="q-title">3. Apa yang terjadi jika hasil <code>prompt()</code> langsung dikalikan tanpa konversi tipe data?</div>
+                    <div class="a-body">
+                        <p>Secara bawaan, <code>prompt()</code> selalu mengembalikan nilai bertipe <code>string</code>. Saat dikalikan (<code>*</code>), JavaScript memang melakukan konversi otomatis (<em>implicit coercion</em>) selama isinya murni angka; namun jika pengguna tidak sengaja memasukkan spasi/huruf atau saat nilai tersebut dijumlahkan dengan <code>+</code> (seperti saat menambah biaya admin), hasilnya akan kacau menjadi penggabungan teks (misalnya <code>"28500" + 1000</code> menjadi <code>"285001000"</code>). Oleh karena itu, wajib dikonversi menggunakan <code>Number()</code>.</p>
+                    </div>
+                </div>
+
+                <div class="answer-card">
+                    <div class="q-title">4. Mengapa <code>trim()</code> berguna untuk mengolah nama pelanggan?</div>
+                    <div class="a-body">
+                        <p>Karena saat mengetik input, pengguna sering tidak sengaja menekan spasi berlebih di awal atau akhir nama (contoh: <code>"  Budi Santoso  "</code>). Fungsi <code>trim()</code> menghapus spasi kosong di tepi teks sehingga tampilan struk rapi dan perhitungan jumlah karakter (<code>length</code>) menjadi akurat sesuai huruf nama aslinya.</p>
+                    </div>
+                </div>
+
+                <div class="answer-card">
+                    <div class="q-title">5. Apa perbedaan <code>toUpperCase()</code> dan <code>toLowerCase()</code>?</div>
+                    <div class="a-body">
+                        <p><code>toUpperCase()</code> mengubah seluruh huruf dalam string menjadi <strong>HURUF KAPITAL</strong> (digunakan pada nama pelanggan dan kelas agar seragam di struk), sedangkan <code>toLowerCase()</code> mengubah seluruh huruf menjadi <strong>huruf kecil</strong> (digunakan pada keterangan jenis voucher).</p>
+                    </div>
+                </div>
+
+                <div class="answer-card">
+                    <div class="q-title">6. Bagaimana menghitung diskon 5% menggunakan JavaScript?</div>
+                    <div class="a-body">
+                        <p>Dengan mengalikan nilai <code>subtotal</code> dengan <code>0.05</code> atau <code>(5 / 100)</code>. Contoh di kode: <code>let diskon = subtotal * (5 / 100);</code>.</p>
+                    </div>
+                </div>
+
+                <div class="answer-card">
+                    <div class="q-title">7. Apa perbedaan operator <code>+</code> untuk <code>string</code> dan <code>number</code>?</div>
+                    <div class="a-body">
+                        <p>Pada tipe data <code>number</code>, operator <code>+</code> berfungsi sebagai <strong>penjumlahan aritmatika</strong> (contoh: <code>28500 + 1000 = 29500</code>). Sedangkan pada tipe data <code>string</code>, operator <code>+</code> berfungsi sebagai <strong>penggabungan teks (concatenation)</strong> (contoh: <code>"SV-" + "001" = "SV-001"</code>).</p>
+                    </div>
+                </div>
+
+                <div class="answer-card">
+                    <div class="q-title">8. Mengapa kode JavaScript sebaiknya dipisahkan ke file eksternal?</div>
+                    <div class="a-body">
+                        <p>Agar struktur proyek rapi dan terpisah sesuai fungsinya (HTML untuk kerangka halaman, CSS untuk tampilan, dan JS untuk logika program). Pemisahan ini memudahkan pembacaan kode, pencarian kesalahan (<em>debugging</em>), serta memungkinkan file JS digunakan kembali di halaman lain.</p>
+                    </div>
+                </div>
+
+                <div class="answer-card">
+                    <div class="q-title">9. Apa fungsi <code>console.log()</code> dalam proses debugging?</div>
+                    <div class="a-body">
+                        <p><code>console.log()</code> berfungsi menampilkan nilai variabel, hasil perhitungan sementara, maupun pengecekan tipe data (<code>typeof</code>) di tab <em>Console</em> browser tanpa mengganggu tampilan utama pengguna, sehingga programmer dapat memastikan rumus berjalan benar sebelum ditampilkan ke struk.</p>
+                    </div>
+                </div>
+
+                <div class="answer-card">
+                    <div class="q-title">10. Jika jumlah voucher berubah dari 3 menjadi 10, bagian mana dari program yang harus berubah?</div>
+                    <div class="a-body">
+                        <p>Hanya <strong>nilai input jumlah pembelian</strong> yang dimasukkan pengguna (pada kolom input <em>Jumlah Beli</em> / variabel <code>jumlahVoucher</code>). Rumus perhitungan di <code>script.js</code> tidak perlu diubah karena sudah menggunakan variabel dinamis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN 12: PENJELASAN 5 BAGIAN KODE PENTING & CHECKLIST -->
+        <section id="penjelasan" class="grid-2">
+            <div class="card">
+                <div class="card-tag">Bagian 12 • Persiapan Wawancara</div>
+                <h2>Penjelasan 5 Bagian Kode Penting</h2>
+                <ol class="challenge-list">
+                    <li><strong><code>Number(...)</code> pada Input:</strong> Mengubah teks dari form/prompt menjadi angka murni agar perhitungan aritmatika akurat dan tidak tergabung sebagai string.</li>
+                    <li><strong><code>namaInput.trim().toUpperCase()</code>:</strong> Membersihkan spasi berlebih di awal/akhir nama sekaligus menyeragamkan format nama menjadi huruf kapital.</li>
+                    <li><strong><code>namaBersih.length</code>:</strong> Menghitung total karakter nama pelanggan yang sudah bersih dari spasi tepi.</li>
+                    <li><strong><code>const BIAYA_ADMIN = 1000</code>:</strong> Menyimpan biaya administrasi tetap sebagai konstanta agar nilainya aman dan mudah dikelola.</li>
+                    <li><strong><code>typeof namaKapital / typeof hargaVoucher</code>:</strong> Memvalidasi di <em>Console</em> bahwa nama bertipe <code>string</code> dan harga/jumlah bertipe <code>number</code>.</li>
+                </ol>
+            </div>
+
+            <div id="checklist" class="card">
+                <div class="card-tag tag-butter">Bagian 12 • Checklist Pengumpulan</div>
+                <h2>Status Kelengkapan Tugas</h2>
+                <div class="checklist-box">
+                    <label><input type="checkbox" checked> Folder proyek <code>smart-voucher</code> sudah dibuat</label>
+                    <label><input type="checkbox" checked> File <code>index.html</code>, <code>style.css</code>, dan <code>script.js</code> terpisah</label>
+                    <label><input type="checkbox" checked> Semua tantangan teknis (No. 1–10) & Misi Tambahan selesai</label>
+                    <label><input type="checkbox" checked> Hasil pengujian 4 skenario (Kasus A–D) sudah diisi & lulus</label>
+                    <label><input type="checkbox" checked> Jawaban 10 pertanyaan refleksi & 5 penjelasan kode siap</label>
+                    <label><input type="checkbox"> Siapkan screenshot aplikasi, console, dan 4 kasus uji</label>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p class="quote">"Program yang baik bukan hanya program yang terlihat menarik, tetapi program yang menghasilkan perhitungan benar, mengolah data dengan tepat, dan dapat dijelaskan oleh pembuatnya."</p>
+            <div class="footer-bottom">
+                <span>Teaching Factory (TeFa) TKJ • Lembar Jawaban LKPD SMART VOUCHER</span>
+                <a href="smart-voucher/index.html" target="_blank">Buka Aplikasi Kasir ↗</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
